@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Norton Technical Support</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f6f7fb;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 500px;
+            margin: 60px auto;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-radius: 10px;
+            padding: 40px 30px 30px 30px;
+            text-align: center;
+        }
+        .logo {
+            width: 100px;
+            margin: 0 auto 20px auto;
+            display: block;
+        }
+        h1 {
+            color: #2e2e2e;
+            margin-bottom: 16px;
+        }
+        p {
+            color: #444;
+            font-size: 1.1em;
+            margin-bottom: 24px;
+        }
+        .support-number {
+            font-size: 1.4em;
+            color: #007c3b;
+            font-weight: bold;
+            background: #e9f7ef;
+            border-radius: 6px;
+            padding: 12px 0;
+            margin-bottom: 22px;
+            letter-spacing: 0.5px;
+        }
+        .btn-call {
+            background: #007c3b;
+            color: #fff;
+            padding: 14px 35px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+            transition: background 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-call:hover {
+            background: #005a27;
+        }
+        .note {
+            font-size: 0.96em;
+            color: #666;
+            margin-top: 22px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/NortonLifeLock_logo.png" alt="Norton Logo">
+        <h1>Norton Technical Support</h1>
+        <p>
+            Need help with your Norton product? Our technical support team is here for you 24/7!
+        </p>
+        <div class="support-number">
+            Call Us: <a href="tel:1-800-000-0000" style="color:inherit; text-decoration:none;">1-800-000-0000</a>
+        </div>
+        <a href="tel:1-800-000-0000" class="btn-call">Call Support</a>
+        <div class="note">
+            For urgent issues like malware, installation, activation, or account help, please call the support number above for immediate assistance.
+        </div>
+    </div>
+</body>
+</html>
